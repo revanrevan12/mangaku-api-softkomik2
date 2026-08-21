@@ -1,0 +1,15 @@
+{
+  "source": "SoftKomik2",
+  "website_url": "https://softkomik.co",
+  "generated_at": "2026-08-21T08:14:44.614Z",
+  "structure": "json-ld",
+  "parser_verdict": "PARSER ERROR",
+  "api_base": "/hcgi/api/generator/api/j24905fa5lk2gtq",
+  "endpoints": [
+    "GET /manga",
+    "GET /search?q=",
+    "GET /manga/{id}",
+    "GET /manga/{id}/chapters",
+    "GET /chapter/{chapterId}"
+  ]
+}
